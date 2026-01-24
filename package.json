@@ -11,10 +11,12 @@
     "start": "node dist/server.js"
   },
   "dependencies": {
+    "@types/ioredis": "^4.28.10",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "ioredis": "^5.9.2",
     "jsonwebtoken": "^9.0.3",
     "ws": "^8.19.0"
   },
